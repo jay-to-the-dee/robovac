@@ -9,6 +9,7 @@ integration for Eufy RoboVac vacuum cleaners.
 - **Multiple Models**: Support for 30+ Eufy RoboVac models
 - **Full Integration**: Start, stop, pause, return to base, and locate
 - **Status Monitoring**: Battery level, cleaning status, and error reporting
+- **Remote Card**: A dashboard card for manual drive, cleaning modes and suction, with keyboard and controller support ([details](remote-card.md))
 
 ## Quick Start
 

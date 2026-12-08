@@ -1,6 +1,10 @@
 {
     "domain": "robovac",
     "name": "Eufy Robovac",
+    "after_dependencies": [
+        "frontend",
+        "http"
+    ],
     "codeowners": [
         "@damacus"
     ],

@@ -7,5 +7,6 @@ nav = [
   "index.md",
   "installation.md",
   "configuration.md",
+  "remote-card.md",
   "troubleshooting.md"
 ]

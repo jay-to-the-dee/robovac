@@ -22,6 +22,7 @@ from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import EVENT_HOMEASSISTANT_STOP, Platform, CONF_IP_ADDRESS
 from homeassistant.core import HomeAssistant
 from .const import CONF_AUTODISCOVERY, CONF_VACS, DOMAIN
+from .frontend import async_register_frontend
 
 from .tuyalocaldiscovery import TuyaLocalDiscovery
 
@@ -48,6 +49,7 @@ async def async_setup(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         True if setup was successful.
     """
     hass.data.setdefault(DOMAIN, {CONF_VACS: {}})
+    await async_register_frontend(hass)
 
     async def update_device(device: Dict[str, Any]) -> None:
         entry = async_get_config_entry_for_device(hass, device["gwId"])
